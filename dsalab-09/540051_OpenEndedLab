@@ -1,0 +1,17 @@
+// BST is suitable for storing students because it organizes records
+// by roll number, allows efficient searching, and displays records in sorted order.
+//
+// Linked List-based Stack is suitable for search history because
+// it follows LIFO and supports dynamic memory allocation.
+
+// BST Operations:
+// insertStudent: O(n) - Worst case occurs when the BST becomes skewed.
+// searchStudent: O(n) - Worst case occurs when the BST becomes skewed.
+
+// LinkedStack Operations:
+// Push: O(1) - Inserts a new node at the top.
+// Pop: O(1) - Removes the top node.
+// Peek: O(1) - Accesses the top element.
+// IsEmpty: O(1) - Checks whether the stack is empty.
+// Display: O(n) - Traverses all stack nodes.
+// ClearStack: O(n) - Deletes all nodes one by one.
