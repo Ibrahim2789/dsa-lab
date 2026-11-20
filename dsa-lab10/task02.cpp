@@ -1,3 +1,8 @@
+/*
+    Name: Muhammad Ibrahim
+    CMS ID: 540051
+    Section: BsCS-2k25-D
+*/
 #include <iostream>
 #include <algorithm>
 #include <string>
